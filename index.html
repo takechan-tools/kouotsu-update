@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>甲乙つけるくん アップデート情報</title>
+  <style>
+    body { font-family: -apple-system, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 20px; color: #333; }
+    h1 { font-size: 1.4em; }
+    pre { background: #f5f5f5; padding: 16px; border-radius: 8px; overflow: auto; }
+  </style>
+</head>
+<body>
+  <h1>甲乙つけるくん アップデート情報</h1>
+  <p>このページは甲乙つけるくんの最新バージョン情報を配信するページです。</p>
+  <p>アプリが自動的に <code>latest.json</code> を参照して更新通知を行います。</p>
+  <h2>latest.json</h2>
+  <pre id="json">読み込み中...</pre>
+  <script>
+    fetch('./latest.json?t=' + Date.now())
+      .then(r => r.json())
+      .then(d => { document.getElementById('json').textContent = JSON.stringify(d, null, 2); });
+  </script>
+</body>
+</html>
