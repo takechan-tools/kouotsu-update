@@ -1,6 +1,9 @@
 {
-  "version": "1.12.3",
-  "published_at": "2026-03-15T00:00:00Z",
-  "notes": [],
+  "version": "1.13.0",
+  "published_at": "2026-03-18T00:00:00Z",
+  "notes": [
+    "PDFメタデータ削除機能を追加（作成者・Creator・Producer等を削除して出力）",
+    "更新通知機能を追加（新バージョンが出ると自動でお知らせ）"
+  ],
   "article_url": "https://note.com/lively_viola52/n/nff57e00fef09"
 }
